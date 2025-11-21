@@ -1,0 +1,2 @@
+D:\programms\MSYS2\mingw64\bin\ar.exe qc liblab5_lib.a CMakeFiles/lab5_lib.dir/src/VectorMemoryResource.cpp.obj
+D:\programms\MSYS2\mingw64\bin\ranlib.exe liblab5_lib.a
